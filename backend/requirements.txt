@@ -1,0 +1,19 @@
+fastapi
+uvicorn[standard]
+python-jose[cryptography]
+sqlalchemy
+psycopg2-binary
+python-multipart
+python-dotenv
+supabase
+httpx
+
+# LlamaIndex
+llama-index-core
+llama-index-vector-stores-postgres
+llama-index-embeddings-google
+llama-index-llms-groq
+llama-index-readers-file
+
+# PDF parsing (used by SimpleDirectoryReader)
+pypdf
